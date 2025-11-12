@@ -1,0 +1,183 @@
+    <!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Gede Bhadra Hane Duniwara</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+   <!-- ====== Navbar Atas ====== -->
+<header class="navbar">
+  <div class="logo-area">
+    <img src="logo1.png" alt="Logo" class="logo-img">
+    <h1>Portofolio Saya</h1>
+  </div>
+  <nav class="nav-links">
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#education">education</a>
+    <a href="#projects">Proyets</a>
+    <a href="#contact">contact</a>
+  </nav>
+</header>
+
+
+    <header id="home" class="section welcome-section">
+        <div class="profile-card">
+            <div class="profile-text">
+                <h2>Salman Abdurrahman Z</h2>
+                <p>Web Developer | Mahasiswa PNUP</p>
+                <p>Membantu membangun solusi digital yang inovatif dan kreatif.</p>
+            </div>
+            <img src="salmander.jpg" alt="Foto Profil" class="profile-img">
+        </div>
+    </header>
+
+    <main>
+
+        <section id="about" class="section dark-section">
+            <h2>Tentang Saya</h2>
+            <div class="content-box">
+                <p>Saya adalah seorang mahasiswa yang sangat antusias dan berdedikasi dalam dunia pemrograman, dengan fokus khusus pada pengembangan web full-stack.
+                   Sejak awal mengenal teknologi, saya selalu tertarik untuk memahami bagaimana membangun aplikasi web yang tidak hanya menarik secara visual, tetapi juga responsif, efisien, dan user-friendly.
+                   Saya memiliki pengalaman dan terus mengembangkan kemampuan dalam bahasa pemrograman dasar seperti HTML, CSS, dan JavaScript, serta berbagai framework modern seperti React, Vue, dan Angular yang saya gunakan untuk membuat aplikasi web yang dinamis dan interaktif</p>
+            </div>
+        </section>
+
+        <section id="education" class="section">
+            <h2>Pendidikan</h2>
+            <div class="grid-container">
+                <div class="card">
+                    <i class="fas fa-school"></i>
+                    <h3>Politeknik Negeri Ujung Pandang</h3>
+                    <p>Jurusan Teknik Informatika dan Komputer </p>
+                    <p>2025 - 2029</p>
+                </div>
+                <div class="card">
+                    <i class="fas fa-laptop-code"></i>
+                    <h3>SMK Telkom Makassar</h3>
+                    <p>Jurusan Rekayasa Perangkat Lunak</p>
+                    <p>2023-2025</p>
+                </div>
+                <div class="card">
+                    <i class="fas fa-school"></i>
+                    <h3>Universitas Hasanuddin </h3>
+                    <p>Jurusan Teknik Informatika</p>
+                    <p>Coming Soon?? </p>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="section dark-section">
+            <h2>Proyek Saya</h2>
+            <div class="project-gallery">
+                <div class="project-card">
+                    <i class="fa-solid fa-globe"></i>
+                    <h3>Website Balai Monitor Makassar</h3>
+                    <p>Website layanan Publik menggunakan laravel </p>
+                    <a href="https://github.com/salmandera/linktree-balmonmks" class="btn-primary">Lihat Proyek</a>
+                </div>
+                 <div class="project-card">
+                    <i class="fa-solid fa-cash-register"></i>
+                    <h3>Website S-kasir</h3>
+                    <p>Website layanan Kasir Jual Beli </p>
+                    <a href="#" class="btn-primary">Lihat Proyek</a>
+                </div>
+                 <div class="project-card">
+                    <i class="fa-solid fa-mug-hot"></i>
+                    <h3>Website The Moon Cafe</h3>
+                    <p>Website Cafe dengan menu yang sangat enak </p>
+                    <a href="https://github.com/salmandera/themooncafe.github.io" class="btn-primary">Lihat Proyek</a>
+                </div>
+                </div>
+        </section>
+
+            <section id="documentation" class="section">
+    <h2>Dokumentasi Proyek</h2>
+    <div class="doc-gallery">
+        <img src="balmon.png" alt="Dokumentasi 1" onclick="showPopup(this.src, this.alt)">
+        <img src="kasir.png" alt="Dokumentasi 2" onclick="showPopup(this.src, this.alt)">
+        <img src="cafe.png" alt="Dokumentasi 3" onclick="showPopup(this.src, this.alt)">
+    </div>
+</section>
+
+<!-- Popup container -->
+<div id="popup" style="display:none; position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(0,0,0,0.8); justify-content:center; align-items:center; z-index:1000;">
+    <span style="position:absolute; top:20px; right:30px; font-size:40px; color:#fff; cursor:pointer;" onclick="closePopup()">&times;</span>
+    <img id="popup-img" src="" alt="" style="max-width:90%; max-height:90%; border:5px solid white; box-shadow: 0 0 20px white;">
+</div>
+
+        <section id="certificates" class="section dark-section">
+            <h2>Sertifikat Saya</h2>
+            <div class="grid-container">
+                <div class="card">
+                    <h3>Sertifikat 1</h3>
+                    <p>Sertifikasi Web Development Dasar</p>
+                </div>
+                <div class="card">
+                    <h3>Sertifikat 2</h3>
+                    <p>Sertifikasi UI/UX Design</p>
+                </div>
+                <div class="card">
+                    <h3>Sertifikat 3</h3>
+                    <p>Sertifikasi full-stack</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="tech-stack" class="section">
+            <h2>Tech Stack</h2>
+            <div class="tech-icons">
+                <i class="fab fa-html5" title="HTML5"></i>
+                <i class="fab fa-css3-alt" title="CSS3"></i>
+                <i class="fab fa-js-square" title="JavaScript"></i>
+                <i class="fab fa-react" title="React"></i>
+                <i class="fab fa-node-js" title="Node.js"></i>
+                </div>
+        </section>
+
+    </main>
+
+    <footer id="contact" class="dark-section">
+        <h2>Hubungi Saya</h2>
+        <div class="social-links">
+            <a href="mailto:salmanabdurrahman263@gmail.com" target="_blank"><i class="fas fa-envelope"></i></a>
+            <a href="https://www.instagram.com/_manzzaa06/" target="_blank"><i class="fab fa-instagram"></i></a>
+            <a href="https://github.com/salmandera" target="_blank"><i class="fab fa-github"></i></a>
+            <a href="https://www.tiktok.com/@salmoon.enakk?is_from_webapp=1&sender_device=pc" target="_blank"><i class="fab fa-tiktok"></i></a>
+        </div>
+        <p>© 2025 Salman Abdurrahman. All rights reserved.</p>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function (e) {
+            e.preventDefault();
+
+            document.querySelector(this.getAttribute('href')).scrollIntoView({
+                behavior: 'smooth'
+            });
+        });
+    });
+});
+function showPopup(src, alt) {
+    const popup = document.getElementById('popup');
+    const popupImg = document.getElementById('popup-img');
+    popupImg.src = src;
+    popupImg.alt = alt;
+    popup.style.display = 'flex';
+}
+
+function closePopup() {
+    const popup = document.getElementById('popup');
+    popup.style.display = 'none';
+}
+
+    </script>
+</body>
+</html>

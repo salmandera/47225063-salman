@@ -1,0 +1,329 @@
+/* Atur ulang dasar dan font */
+body {
+    font-family: sans-serif;
+    margin: 0;
+    padding: 0;
+    /* Latar belakang sangat gelap, seperti kode editor */
+    background-color: #0d0d0d; 
+    color: #e0e0e0; /* Teks berwarna terang */
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+
+/* Warna aksen utama (merah gelap yang menyala) */
+:root {
+    --accent-color: #950615; 
+    --secondary-bg: #1a1a1a;
+    --card-bg: #222222;
+}
+
+/* ====== Navbar Atas ====== */
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: linear-gradient(90deg, #4d0000, #0d0d0d);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 60px;
+  z-index: 1000;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.5);
+}
+
+/* Logo dan teks kiri */
+.logo-area {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.logo-img {
+  width: 60px;
+  height: 50px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.logo-area h1 {
+  color: #ff2c2c;
+  font-size: 1.3rem;
+  letter-spacing: 2px;
+  margin: 0;
+}
+
+/* Link kanan */
+.nav-links {
+  display: flex;
+  gap: 40px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #ff2c2c;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #ffffff;
+}
+
+/* Tambahkan margin atas ke konten utama */
+body {
+  padding-top: 100px;
+}
+
+
+/* -------------------- Bagian Umum -------------------- */
+.section {
+    padding: 80px 5%;
+    min-height: 80vh; /* Agar bagian terlihat penuh pada satu guliran */
+    border-bottom: 1px solid rgba(201, 10, 30, 0.2);
+}
+
+.dark-section {
+    background-color: var(--secondary-bg);
+}
+
+.section h2 {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 50px;
+    color: var(--accent-color);
+    text-transform: uppercase;
+    position: relative;
+}
+
+.section h2::after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 3px;
+    background: var(--accent-color);
+    margin: 10px auto 0;
+}
+
+
+.welcome-section {
+    background: radial-gradient(circle at 70% 50%, rgba(201, 10, 30, 0.2) 0%, transparent 50%), #0d0d0d;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.welcome-section h1 {
+    font-size: 3rem;
+    color: #ffffff;
+    margin-bottom: 40px;
+    /* Efek teks glow halus */
+    text-shadow: 0 0 5px rgba(255, 255, 255, 0.3); 
+}
+
+.profile-card {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 80px;
+    background-color: var(--secondary-bg);
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+    border: 0.5px solid var(--accent-color); /* Garis luar merah */
+    max-width: 900px;
+    width: 100%;
+    height: 300px;
+}
+
+.profile-img {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid var(--accent-color);
+    /* Efek glow pada gambar profil */
+    box-shadow: 0 0 15px var(--accent-color); 
+}
+
+.profile-text h2 {
+    font-size: 2rem;
+    color: #ffffff;
+    margin-bottom: 10px;
+}
+.profile-text p {
+    color: #aaaaaa;
+}
+
+/* -------------------- Tata Letak Kartu (Pendidikan, Sertifikat) -------------------- */
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.card {
+    background-color: var(--card-bg);
+    padding: 30px;
+    border-radius: 8px;
+    text-align: center;
+    border-top: 5px solid var(--accent-color);
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(201, 10, 30, 0.3); /* Hover glow */
+}
+
+.card i {
+    font-size: 3rem;
+    color: var(--accent-color);
+    margin-bottom: 15px;
+}
+
+.card h3 {
+    margin-top: 0;
+    color: #ffffff;
+}
+
+/* -------------------- Proyek dan Dokumentasi -------------------- */
+.project-gallery, .doc-gallery {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.project-card {
+    background-color: var(--card-bg);
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center  ;
+    max-width: 350px;
+    border: 1px solid rgba(201, 10, 30, 0.4);
+}
+.project-card i {
+     font-size: 3rem;
+    color: var(--accent-color);
+    margin-bottom: 15px;
+}
+.project-card a{
+     transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(201, 10, 30, 0.3); 
+}
+
+.doc-gallery img {
+    width: 400px;
+    height: auto;
+    border-radius: 5px;
+    border: 3px solid #333;
+    transition: border-color 0.3s ease;
+}
+.doc-gallery img:hover {
+    border-color: var(--accent-color);
+}
+
+/* -------------------- Tech Stack -------------------- */
+.tech-icons {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    font-size: 3.5rem;
+}
+
+.tech-icons i {
+    color: #aaaaaa;
+    transition: color 0.3s ease;
+}
+
+.tech-icons i:hover {
+    color: var(--accent-color);
+    transform: scale(1.1);
+}
+
+/* -------------------- Tombol dan Link -------------------- */
+.btn-primary, .btn-secondary {
+    display: inline-block;
+    padding: 10px 20px;
+    margin-top: 15px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.btn-primary {
+    background-color: var(--accent-color);
+    color: #fff;
+    border: 1px solid var(--accent-color);
+}
+
+.btn-primary:hover {
+    background-color: #d84315;
+}
+
+.btn-secondary {
+    background-color: transparent;
+    color: var(--accent-color);
+    border: 2px solid var(--accent-color);
+}
+
+.btn-secondary:hover {
+    background-color: var(--accent-color);
+    color: #fff;
+}
+
+
+
+footer {
+    text-align: center;
+    padding: 40px 5%;
+    border-top: 1px solid rgba(201, 10, 30, 0.2);
+}
+
+.social-links {
+    margin: 20px 0;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+.social-links a {
+    color: #e0e0e0;
+    font-size: 2rem;
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.social-links a:hover {
+    color: var(--accent-color);
+    transform: scale(1.1);
+}
+
+/* Tambahan: Responsif Sederhana */
+@media (max-width: 768px) {
+    .welcome-section h1 {
+        font-size: 2rem;
+    }
+    .profile-card {
+        flex-direction: column;
+        text-align: center;
+    }
+    .profile-text {
+        order: 2; /* Pindah teks di bawah gambar */
+    }
+    .profile-img {
+        order: 1;
+        margin-bottom: 20px;
+    }
+    .sidebar {
+        display: none; /* Sembunyikan sidebar di mobile untuk menyederhanakan */
+    }
+}
